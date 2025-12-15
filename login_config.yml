@@ -1,0 +1,14 @@
+credentials:
+  usernames:
+    sweta:
+      email: sweta@gmail.com
+      name: Sweta Kumari
+      city: Patna
+      area: Bihar
+      role: User
+      password: '$2b$12$02JkCmu5WgHFkZwCNS8AlOokEN41CbHT14AFc3b5XtxHIKDIEc4w.'
+
+cookie:
+  name: finding_missing_person_app
+  key: secret_cookie_signature_key_123
+  expiry_days: 30
